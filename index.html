@@ -163,6 +163,8 @@ footer a { color: var(--volt); }
 	.trial { gap: 40px; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before { animation: none !important; transition: none !important; } }
+/* never scroll sideways on phones, whatever pokes out */
+html, body { overflow-x: clip; }
 </style>
 </head>
 <body>
